@@ -1,6 +1,7 @@
-|Date|Project|Company|Venue|Role|
+|Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Project|Company|Venue|Role|
 |:--|:--|:--|:--|:--|
-| Oct 2022| [Trains Project 2022](https://www.slx.co.uk/case-studies/the-magical-christmas-light-trains/) | SLX| Severn Valley Railway/Bluebell Railway| Pre-show Technician, Fit-up crew|
+| Dec 2022| [Les Misérables](https://www.truroschool.com/latest-news/standing-ovations-for-les-miserables/)| The Burrell Theatre/Truro School| Truro School Sports Hall| Associate Lighting Designer/Programmer, Build/Strike crew|
+| Oct 2022| [Trains Project 2022](https://www.slx.co.uk/case-studies/the-magical-christmas-light-trains/)| SLX| Severn Valley Railway/Bluebell Railway| Pre-show Technician, Fit-up crew|
 | Aug 2022| [Underbelly at the Edinburgh Fringe](https://underbellyedinburgh.co.uk/)| Underbelly| Jersey/Lafayette/McEwan Hall (and other Underbelly venues)| Venue Technician, Build/Strike crew|
 | Feb 2022| [CUTAZZ Showcase: Rise](https://cutazz.com/2022/01/20/rise/)| CUTAZZ| Great Hall at the Leys| Get-in crew only|
 | Dec 2021| [The Flint Street Nativity](http://www.combinedactors.org/the-flint-street-nativity-by-tim-firth,-7th-11th-december-2021)| Combined Actors of Cambridge| The ADC Theatre| Get-in crew only|
@@ -29,14 +30,14 @@
 | Jun 2018| [Two](https://www.lutg.org/two.html)| LUTG| Park Hotel, Lancaster| Lighting Designer/Programmer/Operator|
 | Mar 2018| [Spring Awakening](https://www.lutg.org/spring-awakening.html)| LUTG| Nuffield Theatre Lancaster| Lighting Programmer/Operator|
 | Dec 2017| [Macbeth](https://www.lutg.org/macbeth.html)| LUTG| Nuffield Theatre Lancaster| Lighting Programmer/Operator|
-| Jun 2017| Jungle Book (Kids)| Christ College Brecon| Y Neuadd Goffa| Lighting|
-| Dec 2016| Romeo and Juliet| Christ College Brecon| Y Neuadd Goffa| Lighting|
-| Jun 2016| Annie Jr.| Christ College Brecon| Y Neuadd Goffa| Lighting|
-| Feb 2016| 475 (Middle School)| Christ College Brecon| Y Neuadd Goffa| Lighting|
-| Dec 2015| Grease: School Version| Christ College Brecon| Y Neuadd Goffa| Lighting|
-| Jun 2015| Lion King Jr.| Christ College Brecon| Y Neuadd Goffa| Set|
-| Feb 2015| Murder Mystery (Middle School)| Christ College Brecon| Y Neuadd Goffa| Lighting|
-| Dec 2014| Twelfth Night| Christ College Brecon| Y Neuadd Goffa| Sound|
-| Jun 2014| Bugsy Malone| Christ College Brecon| Y Neuadd Goffa| Lighting|
+| Jun 2017| Jungle Book (Kids)| Christ College Brecon| Y Neuadd Goffa| Lighting Designer/Programmer/Operator|
+| Dec 2016| Romeo and Juliet| Christ College Brecon| Y Neuadd Goffa| Lighting Designer/Programmer/Operator|
+| Jun 2016| Annie Jr.| Christ College Brecon| Y Neuadd Goffa| Lighting Designer/Programmer/Operator|
+| Feb 2016| 475 (Middle School)| Christ College Brecon| Y Neuadd Goffa| Lighting Designer/Programmer/Operator|
+| Dec 2015| Grease: School Version| Christ College Brecon| Y Neuadd Goffa| Lighting Designer/Programmer/Operator|
+| Jun 2015| Lion King Jr.| Christ College Brecon| Y Neuadd Goffa| Set building/assembly|
+| Feb 2015| Murder Mystery (Middle School)| Christ College Brecon| Y Neuadd Goffa| Lighting Programmer/Operator|
+| Dec 2014| Twelfth Night| Christ College Brecon| Y Neuadd Goffa| Sound Operator|
+| Jun 2014| Bugsy Malone| Christ College Brecon| Y Neuadd Goffa| Lighting Programmer/Operator|
 | Dec 2013| Les Misérables: Schools Edition| Christ College Brecon| Y Neuadd Goffa| Radio Mic Tech|
 | Dec 2012| Jesus Christ Superstar| Christ College Brecon| Theatr Brycheiniog| Followspot Operator|
