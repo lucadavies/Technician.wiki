@@ -12,10 +12,16 @@ We ran a mostly fixed rig of fresnels and profiles with colour in-fill provided 
   <tr>
     <td width="500">
       <img src="https://github.com/lucadavies/Technician/blob/main/Images/Neuadd-1.jpg" alt="School theatre rake" width="*"/>
-      <p align="center"><i>School Theatre Rake</i></p>
     </td>
     <td width="500">
       <img src="https://github.com/lucadavies/Technician/blob/main/Images/Neuadd-2.jpg" alt="School theatre rake" width="*"/>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <p align="center"><i>School Theatre Rake</i></p>
+    </td>
+    <td>
       <p align="center"><i>School Theatre Stage</i></p>
     </td>
   </tr>
@@ -29,10 +35,16 @@ After school I earned a place at Lancaster University to study Computer Science.
   <tr>
     <td width="500">
       <img src="https://github.com/lucadavies/Technician/blob/main/Images/SUCrew-1.jpg" alt="Fylde College Extrav" width="*"/>
-      <p align="center"><i>Fylde College Extrav setup, a small end-of-year festival. A similar setup is used for the seven other undergraduate colleges at Lancaster University</i></p>
     </td>
     <td width="500" >
       <img src="https://github.com/lucadavies/Technician/blob/main/Images/Nuff.jpg" alt="Nuffield theatre, venue for LUTG's large shows" width="*"/>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <p align="center"><i>Fylde College Extrav setup, a small end-of-year festival. A similar setup is used for the seven other undergraduate colleges at Lancaster University</i></p>
+    </td>
+    <td>
       <p align="center"><i>School Theatre Stage</i></p>
     </td>
   </tr>
@@ -50,10 +62,16 @@ After completing my degree, I first entered industry as a software engineer, con
   <tr>
     <td width="500">
       <img src="https://github.com/lucadavies/Technician/blob/main/Images/Fringe-2.jpg" alt="Underbelly's Circus on the Meadow venue, Lafayette presenting Circus Abyssinia: Tulu" width="*"/>
-      <p align="center"><i>Underbelly's Circus on the Meadow venue, Lafayette presenting Circus Abyssinia: Tulu</i></p>
     </td>
     <td width="500">
       <img src="https://github.com/lucadavies/Technician/blob/main/Images/Trains-1.jpg" alt="SLX Trains project: Severn Valley Railway - Steam in Lights" width="*"/>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <p align="center"><i>Underbelly's Circus on the Meadow venue, Lafayette, presenting Circus Abyssinia: Tulu</i></p>
+    </td>
+    <td>
       <p align="center"><i>SLX Trains project: Severn Valley Railway - Steam in Lights</i></p>
     </td>
   </tr>
