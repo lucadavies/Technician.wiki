@@ -1,497 +1,507 @@
-<h3 id="2022">2022</h3>
+<h3>2022</h3>
 <table>
   <thead>
     <tr>
-      <th align="left">Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-      <th align="left">Project</th>
-      <th align="left">Company</th>
-      <th align="left">Venue</th>
-      <th align="left">Role</th>
+      <th width="96">Date</th>
+      <th>Project</th>
+      <th>Company</th>
+      <th>Venue</th>
+      <th>Role</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="left">Dec 2022</td>
-      <td align="left">
+      <td>Dec 2022</td>
+      <td>
         <a href="https://www.truroschool.com/latest-news/standing-ovations-for-les-miserables/">Les Misérables</a>
       </td>
-      <td align="left">The Burrell Theatre/Truro School</td>
-      <td align="left">Truro School Sports Hall</td>
-      <td align="left">Associate Lighting Designer/Programmer, Build/Strike crew</td>
+      <td>The Burrell Theatre/Truro School</td>
+      <td>Truro School Sports Hall</td>
+      <td>Associate Lighting Designer/Programmer, Build/Strike crew</td>
     </tr>
     <tr>
-      <td align="left">Oct 2022</td>
-      <td align="left">
+      <td>Oct 2022</td>
+      <td>
         <a href="https://www.slx.co.uk/case-studies/the-magical-christmas-light-trains/">Trains Project 2022</a>
       </td>
-      <td align="left">SLX</td>
-      <td align="left">Severn Valley Railway/Bluebell Railway</td>
-      <td align="left">Pre-show Technician, Fit-up crew</td>
+      <td>SLX</td>
+      <td>Severn Valley Railway/Bluebell Railway</td>
+      <td>Pre-show Technician, Fit-up crew</td>
     </tr>
     <tr>
-      <td align="left">Aug 2022</td>
-      <td align="left">
+      <td>Aug 2022</td>
+      <td>
         <a href="https://underbellyedinburgh.co.uk/">Underbelly at the Edinburgh Fringe</a>
       </td>
-      <td align="left">Underbelly</td>
-      <td align="left">Jersey/Lafayette/McEwan Hall (and other Underbelly venues)</td>
-      <td align="left">Venue Technician, Build/Strike crew</td>
+      <td>Underbelly</td>
+      <td>Jersey/Lafayette/McEwan Hall (and other Underbelly venues)</td>
+      <td>Venue Technician, Build/Strike crew</td>
     </tr>
     <tr>
-      <td align="left">Feb 2022</td>
-      <td align="left">
+      <td>Feb 2022</td>
+      <td>
         <a href="https://cutazz.com/2022/01/20/rise/">CUTAZZ Showcase: Rise</a>
       </td>
-      <td align="left">CUTAZZ</td>
-      <td align="left">Great Hall at the Leys</td>
-      <td align="left">Get-in crew only</td>
+      <td>CUTAZZ</td>
+      <td>Great Hall at the Leys</td>
+      <td>Get-in crew only</td>
     </tr>
   </tbody>
 </table>
-<h3 id="2021">2021</h3>
+
+<h3>2021</h3>
 <table>
   <thead>
     <tr>
-      <th align="left">Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-      <th align="left">Project</th>
-      <th align="left">Company</th>
-      <th align="left">Venue</th>
-      <th align="left">Role</th>
+      <th width="96">Date</th>
+      <th>Project</th>
+      <th>Company</th>
+      <th>Venue</th>
+      <th>Role</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="left">Dec 2021</td>
-      <td align="left">
+      <td>Dec 2021</td>
+      <td>
         <a href="http://www.combinedactors.org/the-flint-street-nativity-by-tim-firth,-7th-11th-december-2021">The Flint Street Nativity</a>
       </td>
-      <td align="left">Combined Actors of Cambridge</td>
-      <td align="left">The ADC Theatre</td>
-      <td align="left">Get-in crew only</td>
+      <td>Combined Actors of Cambridge</td>
+      <td>The ADC Theatre</td>
+      <td>Get-in crew only</td>
     </tr>
     <tr>
-      <td align="left">Oct 2021</td>
-      <td align="left">
+      <td>Oct 2021</td>
+      <td>
         <a href="http://camtheatrecompany.co.uk/">Our House</a>
       </td>
-      <td align="left">Cambridge Theatre Company</td>
-      <td align="left">Great Hall at the Leys</td>
-      <td align="left">Get-in crew only</td>
+      <td>Cambridge Theatre Company</td>
+      <td>Great Hall at the Leys</td>
+      <td>Get-in crew only</td>
     </tr>
     <tr>
-      <td align="left">Sep 2021</td>
-      <td align="left">
+      <td>Sep 2021</td>
+      <td>
         <a href="https://www.bawds.org/present-laughter">Present Laughter</a>
       </td>
-      <td align="left">Bawds</td>
-      <td align="left">The ADC Theatre, Cambridge</td>
-      <td align="left">Get-in/get-out crew</td>
+      <td>Bawds</td>
+      <td>The ADC Theatre, Cambridge</td>
+      <td>Get-in/get-out crew</td>
     </tr>
   </tbody>
 </table>
-<h3 id="2020">2020</h3>
+
+<h3>2020</h3>
 <table>
   <thead>
     <tr>
-      <th align="left">Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-      <th align="left">Project</th>
-      <th align="left">Company</th>
-      <th align="left">Venue</th>
-      <th align="left">Role</th>
+      <th width="96">Date</th>
+      <th>Project</th>
+      <th>Company</th>
+      <th>Venue</th>
+      <th>Role</th>
     </tr>
   </thead>
 </table>
-<h3 id="2019">2019</h3>
+
+<h3>2019</h3>
 <table>
   <thead>
     <tr>
-      <th align="left">Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-      <th align="left">Project</th>
-      <th align="left">Company</th>
-      <th align="left">Venue</th>
-      <th align="left">Role</th>
+      <th width="96">Date</th>
+      <th>Project</th>
+      <th>Company</th>
+      <th>Venue</th>
+      <th>Role</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="left">Dec 2019</td>
-      <td align="left">
+      <td>Dec 2019</td>
+      <td>
         <a href="https://www.lutg.org/lear.html">Lear</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">Moor Space, The Dukes Theatre, Lancaster</td>
-      <td align="left">Tech troubleshooting, get-out crew only</td>
+      <td>LUTG</td>
+      <td>Moor Space, The Dukes Theatre, Lancaster</td>
+      <td>Tech troubleshooting, get-out crew only</td>
     </tr>
     <tr>
-      <td align="left">Dec 2019</td>
-      <td align="left">
+      <td>Dec 2019</td>
+      <td>
         <a href="https://www.lutg.org/things-i-know-to-be-true.html">Things I Know To Be True</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">Nuffield Theatre Lancaster</td>
-      <td align="left">Lighting Programmer/Operator</td>
+      <td>LUTG</td>
+      <td>Nuffield Theatre Lancaster</td>
+      <td>Lighting Programmer/Operator</td>
     </tr>
     <tr>
-      <td align="left">Nov 2019</td>
-      <td align="left">
+      <td>Nov 2019</td>
+      <td>
         <a href="https://www.lutg.org/katherine-howard.html">Katherine Howard</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">The Red Lion, Lancaster University</td>
-      <td align="left">Set building, get-out crew only</td>
+      <td>LUTG</td>
+      <td>The Red Lion, Lancaster University</td>
+      <td>Set building, get-out crew only</td>
     </tr>
     <tr>
-      <td align="left">Nov 2019</td>
-      <td align="left">
+      <td>Nov 2019</td>
+      <td>
         <a href="https://www.lutg.org/horatio.html">Horatio</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">LICA Studio, Lancaster University</td>
-      <td align="left">Tech troubleshooting, get-in/get-out crew</td>
+      <td>LUTG</td>
+      <td>LICA Studio, Lancaster University</td>
+      <td>Tech troubleshooting, get-in/get-out crew</td>
     </tr>
     <tr>
-      <td align="left">Aug 2019</td>
-      <td align="left">
+      <td>Aug 2019</td>
+      <td>
         <a href="https://www.lutg.org/dr-faustus-2019.html">Dr. Faustus</a>
       </td>
-      <td align="left">Lancaster Offshoots</td>
-      <td align="left">PQA Venues Q1, Edinburgh Fringe</td>
-      <td align="left">Set ASM</td>
+      <td>Lancaster Offshoots</td>
+      <td>PQA Venues Q1, Edinburgh Fringe</td>
+      <td>Set ASM</td>
     </tr>
     <tr>
-      <td align="left">Jun 2019</td>
-      <td align="left">
+      <td>Jun 2019</td>
+      <td>
         <a href="https://www.lutg.org/twelfth-night.html">Twelfth Night</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">The Dell, Williamson Park, Lancaster</td>
-      <td align="left">Get-out crew only</td>
+      <td>LUTG</td>
+      <td>The Dell, Williamson Park, Lancaster</td>
+      <td>Get-out crew only</td>
     </tr>
     <tr>
-      <td align="left">Jun 2019</td>
-      <td align="left">Tales From the Isles</td>
-      <td align="left">LUTG</td>
-      <td align="left">Chaplaincy, Lancaster University</td>
-      <td align="left">Lighting Programmer/Operator</td>
+      <td>Jun 2019</td>
+      <td>Tales From the Isles</td>
+      <td>LUTG</td>
+      <td>Chaplaincy, Lancaster University</td>
+      <td>Lighting Programmer/Operator</td>
     </tr>
     <tr>
-      <td align="left">Jun 2019</td>
-      <td align="left">
+      <td>Jun 2019</td>
+      <td>
         <a href="https://www.lutg.org/games-and-after-liverpool.html">Games &amp; After Liverpool</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">County Diner/Fylde Common Room/The Red Lion, Lancaster University</td>
-      <td align="left">Technical Stage Manager, Lighting Designer/Programmer/Operator</td>
+      <td>LUTG</td>
+      <td>County Diner/Fylde Common Room/The Red Lion, Lancaster University</td>
+      <td>Technical Stage Manager, Lighting Designer/Programmer/Operator</td>
     </tr>
     <tr>
-      <td align="left">May 2019</td>
-      <td align="left">
+      <td>May 2019</td>
+      <td>
         <a href="https://www.lutg.org/collab.html">Hairspray!</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">Nuffield Theatre Lancaster</td>
-      <td align="left">Set ASM, Tech ASM</td>
+      <td>LUTG</td>
+      <td>Nuffield Theatre Lancaster</td>
+      <td>Set ASM, Tech ASM</td>
     </tr>
     <tr>
-      <td align="left">Mar 2019</td>
-      <td align="left">
+      <td>Mar 2019</td>
+      <td>
         <a href="https://www.lutg.org/dinner.html">Dinner</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">Jack Hylton Room, Lancaster University</td>
-      <td align="left">Get-in/get-out crew</td>
+      <td>LUTG</td>
+      <td>Jack Hylton Room, Lancaster University</td>
+      <td>Get-in/get-out crew</td>
     </tr>
     <tr>
-      <td align="left">Mar 2019</td>
-      <td align="left">
+      <td>Mar 2019</td>
+      <td>
         <a href="https://www.lutg.org/breakfast-at-tiffanys.html">Breakfast At Tiffany&#39;s</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">Nuffield Theatre Lancaster</td>
-      <td align="left">Tech troubleshooting only</td>
+      <td>LUTG</td>
+      <td>Nuffield Theatre Lancaster</td>
+      <td>Tech troubleshooting only</td>
     </tr>
     <tr>
-      <td align="left">Mar 2019</td>
-      <td align="left">
+      <td>Mar 2019</td>
+      <td>
         <a href="https://www.lutg.org/an-ideal-husband.html">An Ideal Husband</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">Kings Arms Hotel, Lancaster</td>
-      <td align="left">Set building only</td>
+      <td>LUTG</td>
+      <td>Kings Arms Hotel, Lancaster</td>
+      <td>Set building only</td>
     </tr>
     <tr>
-      <td align="left">Feb 2019</td>
-      <td align="left">
+      <td>Feb 2019</td>
+      <td>
         <a href="https://www.lutg.org/click.html">Click</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">The Minor Hall, Lancaster University</td>
-      <td align="left">Stage Manager, Lighting Designer/Programmer</td>
+      <td>LUTG</td>
+      <td>The Minor Hall, Lancaster University</td>
+      <td>Stage Manager, Lighting Designer/Programmer</td>
     </tr>
     <tr>
-      <td align="left">Feb 2019</td>
-      <td align="left">
+      <td>Feb 2019</td>
+      <td>
         <a href="https://www.lutg.org/z-is-for-zelda.html">Z Is For Zelda</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">LICA Studio, Lancaster University</td>
-      <td align="left">Technical troubleshooting only</td>
+      <td>LUTG</td>
+      <td>LICA Studio, Lancaster University</td>
+      <td>Technical troubleshooting only</td>
     </tr>
     <tr>
-      <td align="left">Feb 2019</td>
-      <td align="left">
+      <td>Feb 2019</td>
+      <td>
         <a href="https://www.lutg.org/mamma-mia.html">Charity Showcase: Mamma Mia</a>
       </td>
-      <td align="left">Lancaster University Ballroom Dance Society</td>
-      <td align="left">The Great Hall, Lancaster University</td>
-      <td align="left">Get-in/get-out crew</td>
+      <td>Lancaster University Ballroom Dance Society</td>
+      <td>The Great Hall, Lancaster University</td>
+      <td>Get-in/get-out crew</td>
     </tr>
   </tbody>
 </table>
-<h3 id="2018">2018</h3>
+
+<h3>2018</h3>
 <table>
   <thead>
     <tr>
-      <th align="left">Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-      <th align="left">Project</th>
-      <th align="left">Company</th>
-      <th align="left">Venue</th>
-      <th align="left">Role</th>
+      <th width="96">Date</th>
+      <th>Project</th>
+      <th>Company</th>
+      <th>Venue</th>
+      <th>Role</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="left">Dec 2018</td>
-      <td align="left">
+      <td>Dec 2018</td>
+      <td>
         <a href="https://www.lutg.org/love-from-a-stranger.html">Love From A Stranger</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">Kings Arms Hotel, Lancaster</td>
-      <td align="left">Stage Manager, Lighting Designer/Programmer</td>
+      <td>LUTG</td>
+      <td>Kings Arms Hotel, Lancaster</td>
+      <td>Stage Manager, Lighting Designer/Programmer</td>
     </tr>
     <tr>
-      <td align="left">Nov 2018</td>
-      <td align="left">
+      <td>Nov 2018</td>
+      <td>
         <a href="https://www.lutg.org/stop-the-play.html">Stop!... The Play</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">The Playroom, Lancaster University</td>
-      <td align="left">Technical troubleshooting only</td>
+      <td>LUTG</td>
+      <td>The Playroom, Lancaster University</td>
+      <td>Technical troubleshooting only</td>
     </tr>
     <tr>
-      <td align="left">Apr 2018</td>
-      <td align="left">
+      <td>Apr 2018</td>
+      <td>
         <a href="https://www.lutg.org/collab.html">Sister Act: The Musical</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">Nuffield Theatre Lancaster</td>
-      <td align="left">Technical Stage Manager, Lighting Designer/Programmer/Operator</td>
+      <td>LUTG</td>
+      <td>Nuffield Theatre Lancaster</td>
+      <td>Technical Stage Manager, Lighting Designer/Programmer/Operator</td>
     </tr>
     <tr>
-      <td align="left">Jun 2018</td>
-      <td align="left">
+      <td>Jun 2018</td>
+      <td>
         <a href="https://www.lutg.org/the-39-steps.html">The 39 Steps</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">Dalton Rooms, Lancaster</td>
-      <td align="left">Technical troubleshooting only</td>
+      <td>LUTG</td>
+      <td>Dalton Rooms, Lancaster</td>
+      <td>Technical troubleshooting only</td>
     </tr>
     <tr>
-      <td align="left">Jun 2018</td>
-      <td align="left">
+      <td>Jun 2018</td>
+      <td>
         <a href="https://www.lutg.org/dunsinane.html">Dunsinane</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">Brandrigg Room, Lancaster University</td>
-      <td align="left">Get-in crew only</td>
+      <td>LUTG</td>
+      <td>Brandrigg Room, Lancaster University</td>
+      <td>Get-in crew only</td>
     </tr>
     <tr>
-      <td align="left">Jun 2018</td>
-      <td align="left">
+      <td>Jun 2018</td>
+      <td>
         <a href="https://www.lutg.org/two.html">Two</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">Park Hotel, Lancaster</td>
-      <td align="left">Lighting Designer/Programmer/Operator</td>
+      <td>LUTG</td>
+      <td>Park Hotel, Lancaster</td>
+      <td>Lighting Designer/Programmer/Operator</td>
     </tr>
     <tr>
-      <td align="left">Mar 2018</td>
-      <td align="left">
+      <td>Mar 2018</td>
+      <td>
         <a href="https://www.lutg.org/spring-awakening.html">Spring Awakening</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">Nuffield Theatre Lancaster</td>
-      <td align="left">Lighting Programmer/Operator</td>
+      <td>LUTG</td>
+      <td>Nuffield Theatre Lancaster</td>
+      <td>Lighting Programmer/Operator</td>
     </tr>
   </tbody>
 </table>
-<h3 id="2017">2017</h3>
+
+<h3>2017</h3>
 <table>
   <thead>
     <tr>
-      <th align="left">Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-      <th align="left">Project</th>
-      <th align="left">Company</th>
-      <th align="left">Venue</th>
-      <th align="left">Role</th>
+      <th width="96">Date</th>
+      <th>Project</th>
+      <th>Company</th>
+      <th>Venue</th>
+      <th>Role</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="left">Dec 2017</td>
-      <td align="left">
+      <td>Dec 2017</td>
+      <td>
         <a href="https://www.lutg.org/macbeth.html">Macbeth</a>
       </td>
-      <td align="left">LUTG</td>
-      <td align="left">Nuffield Theatre Lancaster</td>
-      <td align="left">Lighting Programmer/Operator</td>
+      <td>LUTG</td>
+      <td>Nuffield Theatre Lancaster</td>
+      <td>Lighting Programmer/Operator</td>
     </tr>
     <tr>
-      <td align="left">Jun 2017</td>
-      <td align="left">Jungle Book (Kids)</td>
-      <td align="left">Christ College Brecon</td>
-      <td align="left">Y Neuadd Goffa</td>
-      <td align="left">Lighting Designer/Programmer/Operator</td>
+      <td>Jun 2017</td>
+      <td>Jungle Book (Kids)</td>
+      <td>Christ College Brecon</td>
+      <td>Y Neuadd Goffa</td>
+      <td>Lighting Designer/Programmer/Operator</td>
     </tr>
   </tbody>
 </table>
-<h3 id="2016">2016</h3>
+
+<h3>2016</h3>
 <table>
   <thead>
     <tr>
-      <th align="left">Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-      <th align="left">Project</th>
-      <th align="left">Company</th>
-      <th align="left">Venue</th>
-      <th align="left">Role</th>
+      <th width="96">Date</th>
+      <th>Project</th>
+      <th>Company</th>
+      <th>Venue</th>
+      <th>Role</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="left">Dec 2016</td>
-      <td align="left">Romeo and Juliet</td>
-      <td align="left">Christ College Brecon</td>
-      <td align="left">Y Neuadd Goffa</td>
-      <td align="left">Lighting Designer/Programmer/Operator</td>
+      <td>Dec 2016</td>
+      <td>Romeo and Juliet</td>
+      <td>Christ College Brecon</td>
+      <td>Y Neuadd Goffa</td>
+      <td>Lighting Designer/Programmer/Operator</td>
     </tr>
     <tr>
-      <td align="left">Jun 2016</td>
-      <td align="left">Annie Jr.</td>
-      <td align="left">Christ College Brecon</td>
-      <td align="left">Y Neuadd Goffa</td>
-      <td align="left">Lighting Designer/Programmer/Operator</td>
+      <td>Jun 2016</td>
+      <td>Annie Jr.</td>
+      <td>Christ College Brecon</td>
+      <td>Y Neuadd Goffa</td>
+      <td>Lighting Designer/Programmer/Operator</td>
     </tr>
     <tr>
-      <td align="left">Feb 2016</td>
-      <td align="left">475 (Middle School)</td>
-      <td align="left">Christ College Brecon</td>
-      <td align="left">Y Neuadd Goffa</td>
-      <td align="left">Lighting Designer/Programmer/Operator</td>
+      <td>Feb 2016</td>
+      <td>475 (Middle School)</td>
+      <td>Christ College Brecon</td>
+      <td>Y Neuadd Goffa</td>
+      <td>Lighting Designer/Programmer/Operator</td>
     </tr>
   </tbody>
 </table>
-<h3 id="2015">2015</h3>
+
+<h3>2015</h3>
 <table>
   <thead>
     <tr>
-      <th align="left">Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-      <th align="left">Project</th>
-      <th align="left">Company</th>
-      <th align="left">Venue</th>
-      <th align="left">Role</th>
+      <th width="96">Date</th>
+      <th>Project</th>
+      <th>Company</th>
+      <th>Venue</th>
+      <th>Role</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="left">Dec 2015</td>
-      <td align="left">Grease: School Version</td>
-      <td align="left">Christ College Brecon</td>
-      <td align="left">Y Neuadd Goffa</td>
-      <td align="left">Lighting Designer/Programmer/Operator</td>
+      <td>Dec 2015</td>
+      <td>Grease: School Version</td>
+      <td>Christ College Brecon</td>
+      <td>Y Neuadd Goffa</td>
+      <td>Lighting Designer/Programmer/Operator</td>
     </tr>
     <tr>
-      <td align="left">Jun 2015</td>
-      <td align="left">Lion King Jr.</td>
-      <td align="left">Christ College Brecon</td>
-      <td align="left">Y Neuadd Goffa</td>
-      <td align="left">Set building/assembly</td>
+      <td>Jun 2015</td>
+      <td>Lion King Jr.</td>
+      <td>Christ College Brecon</td>
+      <td>Y Neuadd Goffa</td>
+      <td>Set building/assembly</td>
     </tr>
     <tr>
-      <td align="left">Feb 2015</td>
-      <td align="left">Murder Mystery (Middle School)</td>
-      <td align="left">Christ College Brecon</td>
-      <td align="left">Y Neuadd Goffa</td>
-      <td align="left">Lighting Programmer/Operator</td>
+      <td>Feb 2015</td>
+      <td>Murder Mystery (Middle School)</td>
+      <td>Christ College Brecon</td>
+      <td>Y Neuadd Goffa</td>
+      <td>Lighting Programmer/Operator</td>
     </tr>
   </tbody>
 </table>
-<h3 id="2014">2014</h3>
+
+<h3>2014</h3>
 <table>
   <thead>
     <tr>
-      <th align="left">Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-      <th align="left">Project</th>
-      <th align="left">Company</th>
-      <th align="left">Venue</th>
-      <th align="left">Role</th>
+      <th width="96">Date</th>
+      <th>Project</th>
+      <th>Company</th>
+      <th>Venue</th>
+      <th>Role</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="left">Dec 2014</td>
-      <td align="left">Twelfth Night</td>
-      <td align="left">Christ College Brecon</td>
-      <td align="left">Y Neuadd Goffa</td>
-      <td align="left">Sound Operator</td>
+      <td>Dec 2014</td>
+      <td>Twelfth Night</td>
+      <td>Christ College Brecon</td>
+      <td>Y Neuadd Goffa</td>
+      <td>Sound Operator</td>
     </tr>
     <tr>
-      <td align="left">Jun 2014</td>
-      <td align="left">Bugsy Malone</td>
-      <td align="left">Christ College Brecon</td>
-      <td align="left">Y Neuadd Goffa</td>
-      <td align="left">Lighting Programmer/Operator</td>
+      <td>Jun 2014</td>
+      <td>Bugsy Malone</td>
+      <td>Christ College Brecon</td>
+      <td>Y Neuadd Goffa</td>
+      <td>Lighting Programmer/Operator</td>
     </tr>
   </tbody>
 </table>
-<h3 id="2013">2013</h3>
+
+<h3>2013</h3>
 <table>
   <thead>
     <tr>
-      <th align="left">Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-      <th align="left">Project</th>
-      <th align="left">Company</th>
-      <th align="left">Venue</th>
-      <th align="left">Role</th>
+      <th width="96">Date</th>
+      <th>Project</th>
+      <th>Company</th>
+      <th>Venue</th>
+      <th>Role</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="left">Dec 2013</td>
-      <td align="left">Les Misérables: Schools Edition</td>
-      <td align="left">Christ College Brecon</td>
-      <td align="left">Y Neuadd Goffa</td>
-      <td align="left">Radio Mic Tech</td>
+      <td>Dec 2013</td>
+      <td>Les Misérables: Schools Edition</td>
+      <td>Christ College Brecon</td>
+      <td>Y Neuadd Goffa</td>
+      <td>Radio Mic Tech</td>
     </tr>
   </tbody>
 </table>
-<h3 id="2012">2012</h3>
+
+<h3>2012</h3>
 <table>
   <thead>
     <tr>
-      <th align="left">Date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-      <th align="left">Project</th>
-      <th align="left">Company</th>
-      <th align="left">Venue</th>
-      <th align="left">Role</th>
+      <th width="96">Date</th>
+      <th>Project</th>
+      <th>Company</th>
+      <th>Venue</th>
+      <th>Role</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="left">Dec 2012</td>
-      <td align="left">Jesus Christ Superstar</td>
-      <td align="left">Christ College Brecon</td>
-      <td align="left">Theatr Brycheiniog</td>
-      <td align="left">Followspot Operator</td>
+      <td>Dec 2012</td>
+      <td>Jesus Christ Superstar</td>
+      <td>Christ College Brecon</td>
+      <td>Theatr Brycheiniog</td>
+      <td>Followspot Operator</td>
     </tr>
   </tbody>
 </table>
