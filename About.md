@@ -45,7 +45,7 @@ After school I earned a place at Lancaster University to study Computer Science.
       <p align="center"><i>Fylde College Extrav setup, a small end-of-year festival. A similar setup is used for the seven other undergraduate colleges at Lancaster University</i></p>
     </td>
     <td>
-      <p align="center"><i>School Theatre Stage</i></p>
+      <p align="center"><i>Nuffield theatre, venue for LUTG's large shows</i></p>
     </td>
   </tr>
 </table>
