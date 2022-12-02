@@ -1,3 +1,5 @@
+Below is a list of credits for my shows and projects. All credits include general crew get-in/get-out unless otherwise stated.
+
 <h3>2022</h3>
 <table>
   <thead>
