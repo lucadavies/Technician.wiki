@@ -1,14 +1,12 @@
-Below is a list of credits for my shows and projects. All credits include general crew get-in/get-out unless otherwise stated.
-
 <h3>2022</h3>
-<table>
+<table width="100%">
   <thead>
     <tr>
-      <th width="97">Date</th>
-      <th width="126">Project</th>
-      <th width="148">Company</th>
-      <th width="242">Venue</th>
-      <th width="283">Role</th>
+      <th width="10%">Date</th>
+      <th width="18%">Project</th>
+      <th width="16%">Company</th>
+      <th width="27%">Venue</th>
+      <th width="20%">Role</th>
     </tr>
   </thead>
   <tbody>
@@ -52,14 +50,14 @@ Below is a list of credits for my shows and projects. All credits include genera
 </table>
 
 <h3>2021</h3>
-<table>
+<table width="100%">
   <thead>
     <tr>
-      <th width="97">Date</th>
-      <th width="126">Project</th>
-      <th width="148">Company</th>
-      <th width="242">Venue</th>
-      <th width="283">Role</th>
+      <th width="10%">Date</th>
+      <th width="18%">Project</th>
+      <th width="16%">Company</th>
+      <th width="27%">Venue</th>
+      <th width="20%">Role</th>
     </tr>
   </thead>
   <tbody>
@@ -94,27 +92,27 @@ Below is a list of credits for my shows and projects. All credits include genera
 </table>
 
 <h3>2020</h3>
-<table>
+<table width="100%">
   <thead>
     <tr>
-      <th width="97">Date</th>
-      <th width="126">Project</th>
-      <th width="148">Company</th>
-      <th width="242">Venue</th>
-      <th width="283">Role</th>
+      <th width="10%">Date</th>
+      <th width="18%">Project</th>
+      <th width="16%">Company</th>
+      <th width="27%">Venue</th>
+      <th width="20%">Role</th>
     </tr>
   </thead>
 </table>
 
 <h3>2019</h3>
-<table>
+<table width="100%">
   <thead>
     <tr>
-      <th width="97">Date</th>
-      <th width="126">Project</th>
-      <th width="148">Company</th>
-      <th width="242">Venue</th>
-      <th width="283">Role</th>
+      <th width="10%">Date</th>
+      <th width="18%">Project</th>
+      <th width="16%">Company</th>
+      <th width="27%">Venue</th>
+      <th width="20%">Role</th>
     </tr>
   </thead>
   <tbody>
@@ -255,14 +253,14 @@ Below is a list of credits for my shows and projects. All credits include genera
 </table>
 
 <h3>2018</h3>
-<table>
+<table width="100%">
   <thead>
     <tr>
-      <th width="97">Date</th>
-      <th width="126">Project</th>
-      <th width="148">Company</th>
-      <th width="242">Venue</th>
-      <th width="283">Role</th>
+      <th width="10%">Date</th>
+      <th width="18%">Project</th>
+      <th width="16%">Company</th>
+      <th width="27%">Venue</th>
+      <th width="20%">Role</th>
     </tr>
   </thead>
   <tbody>
@@ -333,14 +331,14 @@ Below is a list of credits for my shows and projects. All credits include genera
 </table>
 
 <h3>2017</h3>
-<table>
+<table width="100%">
   <thead>
     <tr>
-      <th width="97">Date</th>
-      <th width="126">Project</th>
-      <th width="148">Company</th>
-      <th width="242">Venue</th>
-      <th width="283">Role</th>
+      <th width="10%">Date</th>
+      <th width="18%">Project</th>
+      <th width="16%">Company</th>
+      <th width="27%">Venue</th>
+      <th width="20%">Role</th>
     </tr>
   </thead>
   <tbody>
@@ -364,14 +362,14 @@ Below is a list of credits for my shows and projects. All credits include genera
 </table>
 
 <h3>2016</h3>
-<table>
+<table width="100%">
   <thead>
     <tr>
-      <th width="97">Date</th>
-      <th width="126">Project</th>
-      <th width="148">Company</th>
-      <th width="242">Venue</th>
-      <th width="283">Role</th>
+      <th width="10%">Date</th>
+      <th width="18%">Project</th>
+      <th width="16%">Company</th>
+      <th width="27%">Venue</th>
+      <th width="20%">Role</th>
     </tr>
   </thead>
   <tbody>
@@ -400,14 +398,14 @@ Below is a list of credits for my shows and projects. All credits include genera
 </table>
 
 <h3>2015</h3>
-<table>
+<table width="100%">
   <thead>
     <tr>
-      <th width="97">Date</th>
-      <th width="126">Project</th>
-      <th width="148">Company</th>
-      <th width="242">Venue</th>
-      <th width="283">Role</th>
+      <th width="10%">Date</th>
+      <th width="18%">Project</th>
+      <th width="16%">Company</th>
+      <th width="27%">Venue</th>
+      <th width="20%">Role</th>
     </tr>
   </thead>
   <tbody>
@@ -436,14 +434,14 @@ Below is a list of credits for my shows and projects. All credits include genera
 </table>
 
 <h3>2014</h3>
-<table>
+<table width="100%">
   <thead>
     <tr>
-      <th width="97">Date</th>
-      <th width="126">Project</th>
-      <th width="148">Company</th>
-      <th width="242">Venue</th>
-      <th width="283">Role</th>
+      <th width="10%">Date</th>
+      <th width="18%">Project</th>
+      <th width="16%">Company</th>
+      <th width="27%">Venue</th>
+      <th width="20%">Role</th>
     </tr>
   </thead>
   <tbody>
@@ -465,14 +463,14 @@ Below is a list of credits for my shows and projects. All credits include genera
 </table>
 
 <h3>2013</h3>
-<table>
+<table width="100%">
   <thead>
     <tr>
-      <th width="97">Date</th>
-      <th width="126">Project</th>
-      <th width="148">Company</th>
-      <th width="242">Venue</th>
-      <th width="283">Role</th>
+      <th width="10%">Date</th>
+      <th width="18%">Project</th>
+      <th width="16%">Company</th>
+      <th width="27%">Venue</th>
+      <th width="22%">Role</th>
     </tr>
   </thead>
   <tbody>
@@ -487,14 +485,14 @@ Below is a list of credits for my shows and projects. All credits include genera
 </table>
 
 <h3>2012</h3>
-<table>
+<table width="100%">
   <thead>
     <tr>
-      <th width="97">Date</th>
-      <th width="126">Project</th>
-      <th width="148">Company</th>
-      <th width="242">Venue</th>
-      <th width="283">Role</th>
+      <th width="10%">Date</th>
+      <th width="18%">Project</th>
+      <th width="16%">Company</th>
+      <th width="27%">Venue</th>
+      <th width="20%">Role</th>
     </tr>
   </thead>
   <tbody>
