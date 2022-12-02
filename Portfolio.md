@@ -1,13 +1,23 @@
 |Date|Project|Company|Venue|Role|
-|:--|:--|:--|:--|:---|
-|||||
-|||||
-|||||
-|||||
-| Dec 2018| Love From A Stranger| LUTG| Kings Arms Hotel, Lancaster| Stage Manager|
+|:--|:--|:--|:--|:--|
+| Dec 2019| Lear| LUTG| Moor Space, The Dukes Theatre, Lancaster| Tech troubleshooting, get-out crew only|
+| Dec 2019| Things I Know To Be True| LUTG| Nuffield Theatre Lancaster| Lighting Programmer/Operator|
+| Nov 2019| Katherine Howard| LUTG| The Red Lion, Lancaster University| Set building, get-out crew only|
+| Nov 2019| Horatio| LUTG| LICA Studio, Lancaster University| Tech troubleshooting, get-in/get-out crew|
+| Aug 2019| Dr. Faustus| Lancaster Offshoots| PQA Venues Q1, Edinburgh Fringe| Set ASM|
+| Jun 2019| Tales From the Isles| LUTG| Chaplaincy, Lancaster University| Lighting Programmer/Operator|
+| Jun 2019| Games & After Liverpool| LUTG| County Diner/Fylde Common Room/The Red Lion, Lancaster University| Technical Stage Manager, Lighting Designer/Programmer/Operator
+| May 2019| Hairspray!| LUTG| Nuffield Theatre Lancaster| Set ASM, Tech ASM|
+| Mar 2019| Dinner| LUTG| Jack Hylton Room, Lancaster University| Get-in/get-out crew|
+| Mar 2019| Breakfast At Tiffany's| LUTG| Nuffield Theatre Lancaster| Tech troubleshooting only|
+| Mar 2019| An Ideal Husband| LUTG| Kings Arms Hotel, Lancaster| Set building only|
+| Feb 2019| Click| LUTG| The Minor Hall, Lancaster University| Stage Manager, Lighting Designer/Programmer|
+| Feb 2019| Z Is For Zelda| LUTG| LICA Studio, Lancaster University| Technical troubleshooting only|
+| Feb 2019| Charity Showcase: Mamma Mia| Lancaster University Ballroom Dance Society| The Great Hall, Lancaster University| Get-in/get-out crew|
+| Dec 2018| Love From A Stranger| LUTG| Kings Arms Hotel, Lancaster| Stage Manager, Lighting Designer/Programmer|
 | Nov 2018| Stop!... The Play| LUTG| The Playroom, Lancaster University| Technical troubleshooting only|
-| Apr 2018| Sister Act: The Musical| LUTG| Nuffield Theatre Lancaster| Technical Manager, Lighting Designer/Programmer/Operator|
-| Jun 2018| The 39 Steps| LUTG| Dalton Rooms, Lancaster| Technical Troubleshooting only|
+| Apr 2018| Sister Act: The Musical| LUTG| Nuffield Theatre Lancaster| Technical Stage Manager, Lighting Designer/Programmer/Operator|
+| Jun 2018| The 39 Steps| LUTG| Dalton Rooms, Lancaster| Technical troubleshooting only|
 | Jun 2018| Dunsinane| LUTG| Brandrigg Room, Lancaster University| Get-in crew only|
 | Jun 2018| Two| LUTG| Park Hotel, Lancaster| Lighting Designer/Programmer/Operator|
 | Mar 2018| Spring Awakening| LUTG| Nuffield Theatre Lancaster| Lighting Programmer/Operator|
