@@ -2,7 +2,7 @@
 
 Hi! My name is Luca (sometimes I live on the second floor), and I am theatre and events technician with just about 10 years of experience under various guises.
 
-### How it began
+### How it started
 
 I began during school when I was 13 - in trying to avoid being onstage, I ended up backstage by default, firstly as a followspot operator for our school production of Jesus Christ Superstar. I found I hugely enjoyed the experience and continued to fill my extra time with working backstage in the school's hall and theatre. I was able to try my hand at various roles, but I found myself honing in primarily on lighting.
 
