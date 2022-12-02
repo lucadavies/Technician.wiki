@@ -1,5 +1,11 @@
 |Date|Project|Company|Venue|Role|
 |:--|:--|:--|:--|:--|
+| Oct 2022| Trains Project 2022 | SLX| Severn Valley Railway/Bluebell Railway| Pre-show Technician, Fit-up crew|
+| Aug 2022| Underbelly at the Edinburgh Fringe| Underbelly| Jersey/Lafayette/McEwan Hall (and other Underbelly venues)| Venue Technician, Build/Strike crew|
+| Feb 2022| CUTAZZ Showcase: Rise| CUTAZZ| The Leys School Theatre| Get-in crew only|
+| Dec 2021| The Flint Street Nativity| Combined Actors of Cambridge| The ADC Theatre| Get-in crew only|
+| Oct 2021| Our House| Cambridge Theatre Company| The Leys School Theatre | Get-in crew only|
+| Sep 2021| Present Laughter| Bawds| The ADC Theatre, Cambridge| Get-in/get-out crew|
 | Dec 2019| Lear| LUTG| Moor Space, The Dukes Theatre, Lancaster| Tech troubleshooting, get-out crew only|
 | Dec 2019| Things I Know To Be True| LUTG| Nuffield Theatre Lancaster| Lighting Programmer/Operator|
 | Nov 2019| Katherine Howard| LUTG| The Red Lion, Lancaster University| Set building, get-out crew only|
