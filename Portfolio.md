@@ -3,7 +3,7 @@
   <thead>
     <tr>
       <th width="96">Date</th>
-      <th width="14%">Project</th>
+      <th width="18%">Project</th>
       <th width="16%">Company</th>
       <th width="27%">Venue</th>
       <th width="*">Role</th>
@@ -54,7 +54,7 @@
   <thead>
     <tr>
       <th width="96">Date</th>
-      <th width="14%">Project</th>
+      <th width="18%">Project</th>
       <th width="16%">Company</th>
       <th width="27%">Venue</th>
       <th width="*">Role</th>
@@ -96,7 +96,7 @@
   <thead>
     <tr>
       <th width="96">Date</th>
-      <th width="14%">Project</th>
+      <th width="18%">Project</th>
       <th width="16%">Company</th>
       <th width="27%">Venue</th>
       <th width="*">Role</th>
@@ -109,7 +109,7 @@
   <thead>
     <tr>
       <th width="96">Date</th>
-      <th width="14%">Project</th>
+      <th width="18%">Project</th>
       <th width="16%">Company</th>
       <th width="27%">Venue</th>
       <th width="*">Role</th>
@@ -257,7 +257,7 @@
   <thead>
     <tr>
       <th width="96">Date</th>
-      <th width="14%">Project</th>
+      <th width="18%">Project</th>
       <th width="16%">Company</th>
       <th width="27%">Venue</th>
       <th width="*">Role</th>
@@ -335,7 +335,7 @@
   <thead>
     <tr>
       <th width="96">Date</th>
-      <th width="14%">Project</th>
+      <th width="18%">Project</th>
       <th width="16%">Company</th>
       <th width="27%">Venue</th>
       <th width="*">Role</th>
@@ -366,7 +366,7 @@
   <thead>
     <tr>
       <th width="96">Date</th>
-      <th width="14%">Project</th>
+      <th width="18%">Project</th>
       <th width="16%">Company</th>
       <th width="27%">Venue</th>
       <th width="*">Role</th>
@@ -402,7 +402,7 @@
   <thead>
     <tr>
       <th width="96">Date</th>
-      <th width="14%">Project</th>
+      <th width="18%">Project</th>
       <th width="16%">Company</th>
       <th width="27%">Venue</th>
       <th width="*">Role</th>
@@ -438,7 +438,7 @@
   <thead>
     <tr>
       <th width="96">Date</th>
-      <th width="14%">Project</th>
+      <th width="18%">Project</th>
       <th width="16%">Company</th>
       <th width="27%">Venue</th>
       <th width="*">Role</th>
@@ -467,7 +467,7 @@
   <thead>
     <tr>
       <th width="96">Date</th>
-      <th width="14%">Project</th>
+      <th width="18%">Project</th>
       <th width="16%">Company</th>
       <th width="27%">Venue</th>
       <th width="*">Role</th>
@@ -489,7 +489,7 @@
   <thead>
     <tr>
       <th width="96">Date</th>
-      <th width="14%">Project</th>
+      <th width="18%">Project</th>
       <th width="16%">Company</th>
       <th width="27%">Venue</th>
       <th width="*">Role</th>
