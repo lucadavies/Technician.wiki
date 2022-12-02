@@ -2,7 +2,7 @@
 <table>
   <thead>
     <tr>
-      <th width="96">Date</th>
+      <th width="97">Date</th>
       <th width="126">Project</th>
       <th width="148">Company</th>
       <th width="242">Venue</th>
@@ -53,7 +53,7 @@
 <table>
   <thead>
     <tr>
-      <th width="96">Date</th>
+      <th width="97">Date</th>
       <th width="126">Project</th>
       <th width="148">Company</th>
       <th width="242">Venue</th>
@@ -95,7 +95,7 @@
 <table>
   <thead>
     <tr>
-      <th width="96">Date</th>
+      <th width="97">Date</th>
       <th width="126">Project</th>
       <th width="148">Company</th>
       <th width="242">Venue</th>
@@ -108,7 +108,7 @@
 <table>
   <thead>
     <tr>
-      <th width="96">Date</th>
+      <th width="97">Date</th>
       <th width="126">Project</th>
       <th width="148">Company</th>
       <th width="242">Venue</th>
@@ -256,7 +256,7 @@
 <table>
   <thead>
     <tr>
-      <th width="96">Date</th>
+      <th width="97">Date</th>
       <th width="126">Project</th>
       <th width="148">Company</th>
       <th width="242">Venue</th>
@@ -334,7 +334,7 @@
 <table>
   <thead>
     <tr>
-      <th width="96">Date</th>
+      <th width="97">Date</th>
       <th width="126">Project</th>
       <th width="148">Company</th>
       <th width="242">Venue</th>
@@ -365,7 +365,7 @@
 <table>
   <thead>
     <tr>
-      <th width="96">Date</th>
+      <th width="97">Date</th>
       <th width="126">Project</th>
       <th width="148">Company</th>
       <th width="242">Venue</th>
@@ -401,7 +401,7 @@
 <table>
   <thead>
     <tr>
-      <th width="96">Date</th>
+      <th width="97">Date</th>
       <th width="126">Project</th>
       <th width="148">Company</th>
       <th width="242">Venue</th>
@@ -437,7 +437,7 @@
 <table>
   <thead>
     <tr>
-      <th width="96">Date</th>
+      <th width="97">Date</th>
       <th width="126">Project</th>
       <th width="148">Company</th>
       <th width="242">Venue</th>
@@ -466,7 +466,7 @@
 <table>
   <thead>
     <tr>
-      <th width="96">Date</th>
+      <th width="97">Date</th>
       <th width="126">Project</th>
       <th width="148">Company</th>
       <th width="242">Venue</th>
@@ -488,7 +488,7 @@
 <table>
   <thead>
     <tr>
-      <th width="96">Date</th>
+      <th width="97">Date</th>
       <th width="126">Project</th>
       <th width="148">Company</th>
       <th width="242">Venue</th>
