@@ -1,6 +1,4 @@
-# About how I've ended up here
-
-Hi! My name is Luca (sometimes I live on the second floor), and I am theatre and events technician with just about 10 years of experience under various guises.
+Hi! My name is Luca (I sometimes live on the second floor), and I am theatre and events technician with just about 10 years of experience under various guises.
 
 ### How it started
 
