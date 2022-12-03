@@ -1,13 +1,14 @@
 This page has a plain collection of images from selected projects.
 
 
+
 <table align="center">
   <tr>
     <td width="500">
       <img src="https://github.com/lucadavies/Technician/blob/main/Images/LesMisTruro-1.jpg" alt="Les Misérables" width="*"/>
     </td>
     <td>
-      <p align="center"><i>Les Misérables, finalé</i></p>
+      <p align="center"><i>Les Misérables, Finalé</i></p>
       <p align="center"><i>Burrell Theatre/Truro School, Truro School Sports Hall</i></p>
       <p align="center"><i>Dec 2022</i></p>
     </td>
@@ -17,7 +18,7 @@ This page has a plain collection of images from selected projects.
       <img src="https://github.com/lucadavies/Technician/blob/main/Images/LesMisTruro-3.jpg" alt="Les Misérables" width="*"/>
     </td>
     <td>
-      <p align="center"><i>Les Misérables, finalé</i></p>
+      <p align="center"><i>Les Misérables, Finalé</i></p>
       <p align="center"><i>Burrell Theatre/Truro School, Truro School Sports Hall</i></p>
       <p align="center"><i>Dec 2022</i></p>
     </td>
@@ -66,19 +67,19 @@ This page has a plain collection of images from selected projects.
     <td width="500">
       <img src="https://github.com/lucadavies/Technician/blob/main/Images/Fringe-1.jpg" alt="Underbelly at the Edinburgh Fringe 2022" width="*"/>
     </td>
-    <tr>
-      <td width="500">
-        <img src="https://github.com/lucadavies/Technician/blob/main/Images/Fringe-5.jpg" alt="Underbelly at the Edinburgh Fringe 2022" width="*"/>
-      </td>
-      <td>
-        <p align="center"><i>Underbelly at the Edinburgh Fringe 2022, venue derig</i></p>
-        <p align="center"><i>Underbelly, Lafayette</i></p>
-        <p align="center"><i>Aug 2022</i></p>
-      </td>
-    </tr>
     <td>
       <p align="center"><i>Underbelly at the Edinburgh Fringe 2022, "Beg For Me"</i></p>
       <p align="center"><i>Underbelly, Jersey</i></p>
+      <p align="center"><i>Aug 2022</i></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="500">
+      <img src="https://github.com/lucadavies/Technician/blob/main/Images/Fringe-5.jpg" alt="Underbelly at the Edinburgh Fringe 2022" width="*"/>
+    </td>
+    <td>
+      <p align="center"><i>Underbelly at the Edinburgh Fringe 2022, venue derig</i></p>
+      <p align="center"><i>Underbelly, Lafayette</i></p>
       <p align="center"><i>Aug 2022</i></p>
     </td>
   </tr>
