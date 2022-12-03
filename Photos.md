@@ -8,7 +8,7 @@ This page has a plain collection of images from selected projects.
       <img src="https://github.com/lucadavies/Technician/blob/main/Images/LesMisTruro-1.jpg" alt="Les Misérables" width="*"/>
     </td>
     <td>
-      <p align="center"><i>Les Misérables, Finalé</i></p>
+      <p align="center"><i>Les Misérables, finalé</i></p>
       <p align="center"><i>Burrell Theatre/Truro School, Truro School Sports Hall</i></p>
       <p align="center"><i>Dec 2022</i></p>
     </td>
@@ -18,7 +18,7 @@ This page has a plain collection of images from selected projects.
       <img src="https://github.com/lucadavies/Technician/blob/main/Images/LesMisTruro-3.jpg" alt="Les Misérables" width="*"/>
     </td>
     <td>
-      <p align="center"><i>Les Misérables, Finalé</i></p>
+      <p align="center"><i>Les Misérables, finalé</i></p>
       <p align="center"><i>Burrell Theatre/Truro School, Truro School Sports Hall</i></p>
       <p align="center"><i>Dec 2022</i></p>
     </td>
