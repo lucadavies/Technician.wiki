@@ -1,3 +1,1 @@
-<div>
-  <h2 align="center">Luca Davies</h2>
-</div>
+<h2 align="center"><i>Luca Davies</i></h2>
