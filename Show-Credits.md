@@ -30,15 +30,87 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
       <td>Severn Valley Railway/Bluebell Railway</td>
       <td>Pre-show Technician, Fit-up crew</td>
     </tr>
-    <tr>
-      <td>Aug 2022</td>
-      <td>
-        <a href="https://underbellyedinburgh.co.uk/">Underbelly at the Edinburgh Fringe</a>
-      </td>
-      <td>Underbelly</td>
-      <td>Jersey/Lafayette/McEwan Hall (and other Underbelly venues)</td>
-      <td>Venue Technician, Build/Strike crew</td>
-    </tr>
+     <tr>
+    <td>Aug 2022</td>
+    <td>
+      <a href="https://underbellyedinburgh.co.uk/event/beg-for-me">Beg For Me</a>
+    </td>
+    <td>Underbelly</td>
+    <td>Jersey</td>
+    <td>Venue Technician</td>
+  </tr>
+  <tr>
+    <td>Aug 2022</td>
+    <td>
+      <a href="https://underbellyedinburgh.co.uk/event/jason-byrne-paddy">Jason Byrne: The Paddy Lama - Shed Talks</a>
+    </td>
+    <td>Underbelly</td>
+    <td>Jersey</td>
+    <td>Venue Technician</td>
+  </tr>
+  <tr>
+    <td>Aug 2022</td>
+    <td>
+      <a href="https://underbellyedinburgh.co.uk/event/mitch-benn">Mitch Benn: It's About Time</a>
+    </td>
+    <td>Underbelly</td>
+    <td>Jersey</td>
+    <td>Venue Technician</td>
+  </tr>
+  <tr>
+    <td>Aug 2022</td>
+    <td>
+      <a href="https://underbellyedinburgh.co.uk/event/bilal-zafar">Bilal Zafar: CARE</a>
+    </td>
+    <td>Underbelly</td>
+    <td>Jersey</td>
+    <td>Venue Technician</td>
+  </tr>
+  <tr>
+    <td>Aug 2022</td>
+    <td>
+      <a href="https://underbellyedinburgh.co.uk/event/troy-hawke-sigmund-troyd">Troy Hawke: Sigmund Troy'd</a>
+    </td>
+    <td>Underbelly</td>
+    <td>Jersey/Friesian/McEwan Hall</td>
+    <td>Venue Technician</td>
+  </tr>
+  <tr>
+    <td>Aug 2022</td>
+    <td>
+      <a href="https://underbellyedinburgh.co.uk/event/michelle-shaughnessy">Michelle Shaughnessy: Be Your Own Daddy</a>
+    </td>
+    <td>Underbelly</td>
+    <td>Jersey</td>
+    <td>Venue Technician</td>
+  </tr>
+  <tr>
+    <td>Aug 2022</td>
+    <td>
+      <a href="https://underbellyedinburgh.co.uk/event/posey-mehta">Posey Mehta: I Am Not a Gorilla</a>
+    </td>
+    <td>Underbelly</td>
+    <td>Jersey</td>
+    <td>Venue Technician</td>
+  </tr>
+  <tr>
+    <td>Aug 2022</td>
+    <td>
+      <a href="https://underbellyedinburgh.co.uk/event/circus-abyssinia-tulu">Circus Abyssinia: Tulu</a>
+    </td>
+    <td>Underbelly</td>
+    <td>Lafayette</td>
+    <td>Cover Lighting Operator</td>
+  </tr>
+  <tr>
+    <td>Aug 2022</td>
+    <td>
+      <a href="https://underbellyedinburgh.co.uk/event/symphonic-ibiza">Symphonic Ibiza</a>
+    </td>
+    <td>Underbelly</td>
+    <td>McEwan Hall</td>
+    <td>Cover Lighting Operator</td>
+  </tr>
     <tr>
       <td>Feb 2022</td>
       <td>
