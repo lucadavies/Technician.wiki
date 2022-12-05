@@ -1,1 +1,1 @@
-<h2 align="center"><i>Luca Davies</i></h2>
+Luca Davies
