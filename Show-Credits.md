@@ -1,3 +1,5 @@
+Below is a list of my show credits and the roles I performed for them. Unless otherwise stated, I was also get-in/get-out crew for all of the below.
+
 <h3>2022</h3>
 <table width="100%">
   <thead>
