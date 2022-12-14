@@ -5,31 +5,69 @@ Hi! And welcome to my make-shift protfolio/info page/collection of images for al
 - [Show Credits](https://github.com/lucadavies/Technician/wiki/Show-Credits) - Click here to see a list of my show and event credits
 
 I am an enthusiastic and dedicated technician with nearly ten years' of experience in theatre and events. I am comfortable working alone, as part of a larger team, or in leadership or teaching roles where appropriate. I am highly committed to good organisation and professionalism throughout my work, with a focus on preserving the integrity of the show or project. I am also keen to learn and develop my skillset at all turns, with a particular penchant for learning lighting control systems.
-<!--<table>
-  <th>
-        General
-  </th>
+<table>
   <th>
         Lighting
   </th>
   <th>
         Sound
   </th>
+  <th>
+        General
+  </th>
   <tbody>
-    <tr>
+    <tr valign="top">
       <td>
-        general:
+        <ul>
+          <li>ETC
+            <ul>
+              <li>Eos family</li>
+              <li>ColorSource</li>
+              <li>Congo/Cobalt</li>
+            </ul>
+          </li>
+          <li>Zero 88
+            <ul>
+              <li>FLX</li>
+              <li>Frog family</li>
+              <li>Jester & Juggler</li>
+            </ul>
+          </li>
+          <li>Avolites
+            <ul>
+              <li>Tiger Touch</li>
+              <li>Quartz</li>
+            </ul>
+          </li>
+        </ul>
       </td>
       <td>
-        lighting:
+        <ul>
+          <li>Digital
+            <ul>
+              <li>Midas/Behringer M32/X32 series</li>
+              <li>Allen & Heath Qu series</li>
+              <li>Roland V-Mixer series</li>
+            </ul>
+          </li>
+          <li>Analogue
+            <ul>
+              <li>Behringer Xenyx series</li>
+              <li>Allen & Heath ZED series</li>
+              <li>Soundcraft EPM series</li>
+            </ul>
+          </li>
+        <ul>
       </td>
       <td>
-        sound:
+        <ul>
+          <li>Rigging of conventional and intelligent lighting</li>
+          <li>Familiarity with counterweight fly systems</li>
+        </ul>
       </td>
     </tr>
   </tbody>
-</table> -->
-
+</table>
 I am well versed and competent with the following lighting consoles:
 <ul>
   <li>ETC
@@ -53,6 +91,24 @@ I am well versed and competent with the following lighting consoles:
     </ul>
   </li>
 </ul>
+
+I am familiar with a range of digital and analogue sound desks:
+<ul>
+  <li>Digital
+    <ul>
+      <li>Midas/Behringer M32/X32 series</li>
+      <li>Allen & Heath Qu series</li>
+      <li>Roland V-Mixer series</li>
+    </ul>
+  </li>
+  <li>Analogue
+    <ul>
+      <li>Behringer Xenyx series</li>
+      <li>Allen & Heath ZED series</li>
+      <li>Soundcraft EPM series</li>
+    </ul>
+  </li>
+<ul>
 
 <table align="center">
   <tr>
