@@ -15,6 +15,15 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Dec 2022</td>
       <td>
+        <a href="https://wno.org.uk/whats-on/opera-gala-with-carlo-rizzi-and-wno-orchestra">Welsh National Orchestra Opera Gala</a>
+      </td>
+      <td>Royal Welsh College of Music and Drama</td>
+      <td>Dora Stoutzker Hall</td>
+      <td>Lighting Programmer/Operator</td>
+    </tr>
+    <tr>
+      <td>Dec 2022</td>
+      <td>
         <a href="https://www.truroschool.com/latest-news/standing-ovations-for-les-miserables/">Les Misérables</a>
       </td>
       <td>The Burrell Theatre/Truro School</td>
