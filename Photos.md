@@ -1,4 +1,4 @@
-This page has a plain collection of images from selected projects.
+This page has a collection of images from selected projects.
 
 
 
