@@ -68,47 +68,6 @@ I am an enthusiastic and dedicated technician with nearly ten years' of experien
     </tr>
   </tbody>
 </table>
-I am well versed and competent with the following lighting consoles:
-<ul>
-  <li>ETC
-    <ul>
-      <li>Eos family</li>
-      <li>ColorSource</li>
-      <li>Congo/Cobalt</li>
-    </ul>
-  </li>
-  <li>Zero 88
-    <ul>
-      <li>FLX</li>
-      <li>Frog family</li>
-      <li>Jester & Juggler</li>
-    </ul>
-  </li>
-  <li>Avolites
-    <ul>
-      <li>Tiger Touch</li>
-      <li>Quartz</li>
-    </ul>
-  </li>
-</ul>
-
-I am familiar with a range of digital and analogue sound desks:
-<ul>
-  <li>Digital
-    <ul>
-      <li>Midas/Behringer M32/X32 series</li>
-      <li>Allen & Heath Qu series</li>
-      <li>Roland V-Mixer series</li>
-    </ul>
-  </li>
-  <li>Analogue
-    <ul>
-      <li>Behringer Xenyx series</li>
-      <li>Allen & Heath ZED series</li>
-      <li>Soundcraft EPM series</li>
-    </ul>
-  </li>
-<ul>
 
 <table align="center">
   <tr>
