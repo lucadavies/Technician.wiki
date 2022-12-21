@@ -15,6 +15,15 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Dec 2022</td>
       <td>
+        <a href="https://www.rwcmd.ac.uk/events/2022-12/kinetic-school-performing-arts-peter-pan">Kinetic School of Performing Arts: Peter Pan</a>
+      </td>
+      <td>Royal Welsh College of Music and Drama</td>
+      <td>Richard Burton Theatre</td>
+      <td>Stage Crew</td>
+    </tr>
+    <tr>
+      <td>Dec 2022</td>
+      <td>
         <a href="https://wno.org.uk/whats-on/opera-gala-with-carlo-rizzi-and-wno-orchestra">Welsh National Orchestra Opera Gala</a>
       </td>
       <td>Royal Welsh College of Music and Drama</td>
