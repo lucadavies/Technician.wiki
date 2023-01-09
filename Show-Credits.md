@@ -363,7 +363,7 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
       </td>
       <td>LUTG</td>
       <td>Kings Arms Hotel, Lancaster</td>
-      <td>Stage Manager, Lighting Designer/Programmer</td>
+      <td>Stage Manager, Lighting Designer/Programmer, Set Designer/Builder</td>
     </tr>
     <tr>
       <td>Nov 2018</td>
