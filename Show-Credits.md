@@ -224,7 +224,7 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
       </td>
       <td>LUTG</td>
       <td>Nuffield Theatre Lancaster</td>
-      <td>Lighting Programmer/Operator</td>
+      <td>Lighting Programmer/Operator, Set Builder</td>
     </tr>
     <tr>
       <td>Nov 2019</td>
@@ -251,7 +251,7 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
       </td>
       <td>Lancaster Offshoots</td>
       <td>PQA Venues Q1, Edinburgh Fringe</td>
-      <td>Set ASM</td>
+      <td>Set Builder, ASM</td>
     </tr>
     <tr>
       <td>Jun 2019</td>
@@ -285,7 +285,7 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
       </td>
       <td>LUTG</td>
       <td>Nuffield Theatre Lancaster</td>
-      <td>Set ASM, Tech ASM</td>
+      <td>Set Builder, Tech ASM</td>
     </tr>
     <tr>
       <td>Mar 2019</td>
@@ -321,7 +321,7 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
       </td>
       <td>LUTG</td>
       <td>The Minor Hall, Lancaster University</td>
-      <td>Stage Manager, Lighting Designer/Programmer</td>
+      <td>Stage Manager, Lighting Designer/Programmer, Set Designer/Builder</td>
     </tr>
     <tr>
       <td>Feb 2019</td>
