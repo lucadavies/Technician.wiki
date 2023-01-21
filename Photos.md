@@ -193,4 +193,34 @@ This page has a collection of images from selected projects.
       <p align="center"><i>Jun 2017</i></p>
     </td>
   </tr>
+  <tr>
+    <td width="500">
+      <img src="https://github.com/lucadavies/Technician/blob/main/Images/Annie.jpg" alt="Annie" width="*"/>
+    </td>
+    <td>
+      <p align="center"><i>Annie</i></p>
+      <p align="center"><i>Christ College Brecon, Y Neuadd Goffa</i></p>
+      <p align="center"><i>Jun 2016</i></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="500">
+      <img src="https://github.com/lucadavies/Technician/blob/main/Images/TwelfthNight.jpg" alt="Twelfth Night" width="*"/>
+    </td>
+    <td>
+      <p align="center"><i>Twelfth Night</i></p>
+      <p align="center"><i>Christ College Brecon, Y Neuadd Goffa</i></p>
+      <p align="center"><i>Dec 2014</i></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="500">
+      <img src="https://github.com/lucadavies/Technician/blob/main/Images/LesMisCCB.jpg" alt="Les Misérables" width="*"/>
+    </td>
+    <td>
+      <p align="center"><i>Les Misérables</i></p>
+      <p align="center"><i>Christ College Brecon, Y Neuadd Goffa</i></p>
+      <p align="center"><i>Dec 2013</i></p>
+    </td>
+  </tr>
 </table>
