@@ -159,7 +159,7 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
         <a href="http://www.combinedactors.org/the-flint-street-nativity-by-tim-firth,-7th-11th-december-2021">The Flint Street Nativity</a>
       </td>
       <td>Combined Actors of Cambridge</td>
-      <td>The ADC Theatre</td>
+      <td>The ADC Theatre, Cambridge</td>
       <td>Get-in crew only</td>
     </tr>
     <tr>
@@ -168,7 +168,7 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
         <a href="http://camtheatrecompany.co.uk/">Our House</a>
       </td>
       <td>Cambridge Theatre Company</td>
-      <td>Great Hall at the Leys</td>
+      <td>Great Hall at the Leys, Cambridge</td>
       <td>Get-in crew only</td>
     </tr>
     <tr>
