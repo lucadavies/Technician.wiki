@@ -13,6 +13,15 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
   </thead>
   <tbody>
     <tr>
+      <td>Mar 2023</td>
+      <td>
+        <a href="https://www.chapter.org/whats-on/performance/parama-2-tic-toc/4654">Tic Toc</a>
+      </td>
+      <td>Parama2</td>
+      <td>Chapter Arts Centre then on Wales tour (14 dates)</td>
+      <td>Relighter (Touring)</td>
+    </tr>
+    <tr>
       <td>Dec 2022</td>
       <td>
         <a href="https://www.rwcmd.ac.uk/events/2022-12/kinetic-school-performing-arts-peter-pan">Kinetic School of Performing Arts: Peter Pan</a>
