@@ -5,6 +5,6 @@
   <p align="center">
     <a href="https://github.com/lucadavies/Technician/wiki/About">About</a> |
     <a href="https://github.com/lucadavies/Technician/wiki/Photos">Photos</a> |
-    <a href="https://github.com/lucadavies/Technician/wiki/Show-Credits">Show Credits</a>
+    <a href="https://github.com/lucadavies/Technician/wiki/Show-Credits">Credits</a>
   </p>
 </div>
