@@ -54,7 +54,7 @@ I was accepted onto the team for the National Student Drama Festival 2020 as a t
 
 ### How my plans changed
 
-After completing my degree, I first entered industry as a software engineer, continuing voluntary theatre work on the side with the Penguin Club who assist a number of  amateur dramatics groups in Cambridge, and at the Cambridge Arts Theatre. After a year of trying to enjoy my work in software without much success, I applied to work at the Edinburgh Fringe festival, as I had hoped to prior to the pandemic. Upon being accepted by Underbelly as a venue technician, I asked for unpaid leave from work for the festival. This was turned down. As I was already unhappy and considering a change of plan, I took a leap of faith and made the decision to quit. I jumped straight into working the full Edinburgh Fringe Festival 2022, and following that I went freelance to take work where and when I could. Since doing so I have worked with SLX, Royal Welsh College of Music and Drama, and Truro School, and am actively looking for more work for the new year.
+After completing my degree, I first entered industry as a software engineer, continuing voluntary theatre work on the side with the Penguin Club who assist a number of  amateur dramatics groups in Cambridge, and at the Cambridge Arts Theatre. After a year of trying to enjoy my work in software without much success, I applied to work at the Edinburgh Fringe festival, as I had hoped to prior to the pandemic. Upon being accepted by Underbelly as a venue technician, I asked for unpaid leave from work for the festival. This was turned down. As I was already unhappy and considering a change of plan, I took a leap of faith and made the decision to quit. I jumped straight into working the full Edinburgh Fringe Festival 2022, and following that I went freelance to take work where and when I could. Since doing so I have worked with SLX, Royal Welsh College of Music and Drama, and Truro School, though I soon found it difficult to get a solid footing living out of the family home in a very rural area.
 
 <table align="center">
   <tr>
@@ -75,4 +75,27 @@ After completing my degree, I first entered industry as a software engineer, con
   </tr>
 </table>
 
-<i>Dec. 2022</i>
+### Current Status
+
+I decided to look for fulltime work to allow financial grounding the leave home, and I found this at the Everyman Theatre, Cheltenham where I am currently one of the four-person LX/Sound team, supporting all technical needs of a 700-seat receiving theatre with large touring shows coming through weekly. I am learning and solidifying a huge amount of knowledge and skills day-to-day and enjoying doing so. I am still keeping an eye out for occasional freelance work and am interested in touring in the future but am immensely enjoying my current role at the moment!
+
+<table align="center">
+  <tr>
+    <td width="500">
+      <img src="https://github.com/lucadavies/Technician/blob/main/Images/Everyman-1.jpg" alt="The Everyman Theatre, Cheltenham" width="*"/>
+    </td>
+    <td width="500">
+      <img src="https://github.com/lucadavies/Technician/blob/main/Images/Everyman-2.jpg" alt="On stage, while hosting <i>Titanic: The Musical</i>." width="*"/>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <p align="center"><i>The Everyman Theatre, Cheltenham</i></p>
+    </td>
+    <td>
+      <p align="center"><i>On stage, while hosting <i>Titanic: The Musical</i>.</i></p>
+    </td>
+  </tr>
+</table>
+
+<i>Jun. 2023</i>
