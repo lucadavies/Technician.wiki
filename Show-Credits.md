@@ -1,6 +1,6 @@
 Below is a list of my show credits and the roles I performed for them. Unless otherwise stated, I was also get-in/get-out crew for all of the below.
 
-<h3>2022</h3>
+<h3>2023</h3>
 <table width="100%">
   <thead>
     <tr>
@@ -21,6 +21,21 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
       <td>Chapter Arts Centre then on Wales tour (14 dates)</td>
       <td>Relighter (Touring)</td>
     </tr>
+  </tbody>
+</table>
+
+<h3>2022</h3>
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="10%">Date</th>
+      <th width="18%">Project</th>
+      <th width="16%">Company</th>
+      <th width="27%">Venue</th>
+      <th width="*">Role</th>
+    </tr>
+  </thead>
+  <tbody>
     <tr>
       <td>Dec 2022</td>
       <td>
