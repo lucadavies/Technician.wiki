@@ -21,6 +21,15 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
       <td>Chapter Arts Centre then on Wales tour (14 dates)</td>
       <td>Relighter (Touring)</td>
     </tr>
+    <tr>
+      <td>Feb 2023</td>
+      <td>
+        <a href="https://leewayproductions.com/previous-productions/queerway/">Queerway</a>
+      </td>
+      <td>Leeway Productions</td>
+      <td>Theatr Soar, Merthyr Tydfil</td>
+      <td>Relighter</td>
+    </tr>
   </tbody>
 </table>
 
