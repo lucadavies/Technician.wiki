@@ -4,7 +4,9 @@ Hi! And welcome to my make-shift portfolio/info page/collection of images for al
 - [Photos](https://github.com/lucadavies/Technician/wiki/Photos) - Click here to see a collection of photos from my work
 - [Show Credits](https://github.com/lucadavies/Technician/wiki/Show-Credits) - Click here to see a list of my show and event credits
 
-I am an enthusiastic and dedicated technician with nearly ten years' of experience in theatre and events. I am comfortable working alone, as part of a larger team, or in leadership or teaching roles where appropriate. I am highly committed to good organisation and professionalism throughout my work, with a focus on delivering the show or project to the highest standard possible. I am also keen to learn and develop my skillset at all turns, with a particular penchant for learning new lighting control systems.
+I am an enthusiastic and dedicated technician with nearly ten years' of experience in theatre and events. I am comfortable working alone, as part of a larger team, or in leadership and teaching roles where appropriate. I am highly committed to good organisation and professionalism throughout my work, permanently with a focus on delivering the show or project to the highest standard possible. I am always keen to learn and develop my skillset at all turns, be that building on my existing skills are picking up the basics of something entirely new.
+
+I'm currently working as a Lighting & Sound Technician at the Everyman Theatre in Cheltenham, supporting the day-to-day operations of a regional receiving theatre.
 <table>
   <th>
         Lighting
