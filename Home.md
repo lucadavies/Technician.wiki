@@ -4,7 +4,9 @@ Hi! And welcome to my make-shift portfolio/info page/collection of images for al
 - [Photos](https://github.com/lucadavies/Technician/wiki/Photos) - Click here to see a collection of photos from my work
 - [Show Credits](https://github.com/lucadavies/Technician/wiki/Show-Credits) - Click here to see a list of my show and event credits
 
-I am an enthusiastic and dedicated technician with nearly ten years' of experience in theatre and events. I am comfortable working alone, as part of a larger team, or in leadership and teaching roles where appropriate. I am highly committed to professionalism and good organisation throughout my work, and have a permanent focus on delivering the show or project to the highest standard possible. I am always keen to learn and develop my skillset at all turns, be that building on my existing skills are picking up the basics of something entirely new.
+Enthusiastic and dedicated technician with nearly ten years' of experience in theatre and events. I am comfortable working alone, as part of a larger team, or in leadership and teaching roles where appropriate. I am highly committed to professionalism and good organisation throughout my work, and have a permanent focus on delivering the show or project to the highest standard possible. I am always keen to learn and develop my skillset at all turns, be that building on my existing skills are picking up the basics of something entirely new.
+
+I am a multiskilled technician with an LX bias, skilled with Eos consoles and competent with Avolites and Zero88 consoles. Confident setting up most analogue and digital mixing desks, and able to mix simple shows. Also familiar with programming and operating QLab.
 
 I'm currently working as a Lighting & Sound Technician at the Everyman Theatre in Cheltenham, supporting the day-to-day operations of a regional receiving theatre.
 
