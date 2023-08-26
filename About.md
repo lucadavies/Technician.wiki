@@ -77,7 +77,7 @@ After completing my degree, I first entered industry as a software engineer, con
 
 ### Current Status
 
-I decided to look for fulltime work to allow financial grounding the leave home, and I found this at the Everyman Theatre, Cheltenham where I am currently one of the four-person LX/Sound team, supporting all technical needs of a 700-seat receiving theatre with large touring shows coming through weekly. I am learning and solidifying a huge amount of knowledge and skills day-to-day and enjoying doing so. I am still keeping an eye out for occasional freelance work and am interested in touring in the future but am immensely enjoying my current role at the moment!
+I decided to look for fulltime work to allow the financial grounding to leave home, and I found this at the Everyman Theatre, Cheltenham where I am currently one of the four-person LX/Sound team, supporting all technical needs of a 700-seat receiving theatre with large touring shows coming through weekly. I am learning and solidifying a huge amount of knowledge and skills day-to-day and enjoying doing so. I am still keeping an eye out for occasional freelance work and am interested in touring in the future but am immensely enjoying my current role at the moment!
 
 <table align="center">
   <tr>
