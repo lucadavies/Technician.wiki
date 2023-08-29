@@ -17,7 +17,7 @@ We ran a mostly fixed rig of fresnels and profiles with colour in-fill provided 
   </tr>
   <tr>
     <td>
-      <p align="center"><i>School Theatre Rake</i></p>
+      <p align="center"><i>School Theatre Seating</i></p>
     </td>
     <td>
       <p align="center"><i>School Theatre Stage</i></p>
