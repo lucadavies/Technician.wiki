@@ -59,7 +59,7 @@ After completing my degree, I first entered industry as a software engineer, con
 <table align="center">
   <tr>
     <td width="500">
-      <img src="https://github.com/lucadavies/Technician/blob/main/Images/Fringe-2.jpg" alt="Underbelly's Circus on the Meadow venue, Lafayette presenting Circus Abyssinia: Tulu" width="*"/>
+      <img src="https://github.com/lucadavies/Technician/blob/main/Images/Fringe-2.jpg" alt="Underbelly's Circus on the Meadows venue, Lafayette presenting Circus Abyssinia: Tulu" width="*"/>
     </td>
     <td width="500">
       <img src="https://github.com/lucadavies/Technician/blob/main/Images/Trains-1.jpg" alt="SLX Trains project: Severn Valley Railway - Steam in Lights" width="*"/>
@@ -67,7 +67,7 @@ After completing my degree, I first entered industry as a software engineer, con
   </tr>
   <tr>
     <td>
-      <p align="center"><i>Underbelly's Circus on the Meadow venue, Lafayette, presenting Circus Abyssinia: Tulu</i></p>
+      <p align="center"><i>Underbelly's Circus on the Meadows venue, Lafayette, presenting Circus Abyssinia: Tulu</i></p>
     </td>
     <td>
       <p align="center"><i>SLX Trains project: Severn Valley Railway - Steam in Lights</i></p>
