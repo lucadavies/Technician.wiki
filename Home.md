@@ -51,6 +51,7 @@ Not actively looking for work, but always open to hearing about available opport
         <ul>
           <li>Digital
             <ul>
+              <li>Yamaha QL/CL series</li>
               <li>Midas/Behringer M32/X32 series</li>
               <li>Allen & Heath Qu series</li>
               <li>Roland V-Mixer series</li>
