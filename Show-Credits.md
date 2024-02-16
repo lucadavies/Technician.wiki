@@ -13,6 +13,15 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
   </thead>
   <tbody>
     <tr>
+      <td>Nov 2023</td>
+      <td>
+        <a href="https://www.slx.co.uk/case-studies/the-magical-christmas-light-trains/">Trains Project 2023</a>
+      </td>
+      <td>SLX</td>
+      <td>Bluebell Railway</td>
+      <td>Fit-up crew</td>
+    </tr>
+    <tr>
       <td>Mar 2023</td>
       <td>
         <a href="https://www.chapter.org/whats-on/performance/parama-2-tic-toc/4654">Tic Toc</a>
