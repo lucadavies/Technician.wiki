@@ -1,5 +1,62 @@
 Below is a list of my show credits and the roles I performed for them. Unless otherwise stated, I was also get-in/get-out crew for all of the below.
 
+<h3>2025</h3>
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="10%">Date</th>
+      <th width="18%">Project</th>
+      <th width="16%">Company</th>
+      <th width="27%">Venue</th>
+      <th width="*">Role</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Nov 2025</td>
+      <td>
+        <a href="https://www.encorepr.co.uk/oh-yes-he-is-tweedy-returns-for-the-everyman-theatres-2025-26-pantomime-robin-hood-and-his-merry-men/">Robin Hood & His Merry Men</a>
+      </td>
+      <td>Everyman Theatre</td>
+      <td>Everyman Theatre, Cheltenham</td>
+      <td>Sound No.1, Fit-up/strike crew</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>2024</h3>
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="10%">Date</th>
+      <th width="18%">Project</th>
+      <th width="16%">Company</th>
+      <th width="27%">Venue</th>
+      <th width="*">Role</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Nov 2024</td>
+      <td>
+        <a href="https://www.encorepr.co.uk/the-everyman-theatre-announces-aladdin-cast-featuring-returning-audience-favourites/">Aladdin</a>
+      </td>
+      <td>Everyman Theatre</td>
+      <td>Everyman Theatre, Cheltenham</td>
+      <td>Sound No.2/Pyro, Sound No.1 Cover, Fit-up/strike crew</td>
+    </tr>
+    <tr>
+      <td>Apr 2024</td>
+      <td>
+        <a href="https://www.encorepr.co.uk/shakespeare-and-clowning-collide-in-the-everyman-theatres-production-of-a-midsummer-nights-dream/">A Midsummer Night's Dream</a>
+      </td>
+      <td>Everyman Theatre</td>
+      <td>Everyman Theatre, Cheltenham then UK tour (4 dates)</td>
+      <td>Production LX, Relighter (Touring)</td>
+    </tr>
+  </tbody>
+</table>
+
 <h3>2023</h3>
 <table width="100%">
   <thead>
@@ -15,6 +72,15 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Nov 2023</td>
       <td>
+        <a href="https://www.encorepr.co.uk/everyman-theatre-announces-cast-and-creative-team-behind-brand-new-2023-pantomime-mother-goose/">Mother Goose</a>
+      </td>
+      <td>Everyman Theatre</td>
+      <td>Everyman Theatre, Cheltenham</td>
+      <td>Sound No.2/Pyro, Sound No.1 Cover, Fit-up/strike crew</td>
+    </tr>
+    <tr>
+      <td>Nov 2023</td>
+      <td>
         <a href="https://www.slx.co.uk/case-studies/the-magical-christmas-light-trains/">Trains Project 2023</a>
       </td>
       <td>SLX</td>
@@ -27,7 +93,7 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
         <a href="https://www.chapter.org/whats-on/performance/parama-2-tic-toc/4654">Tic Toc</a>
       </td>
       <td>Parama2</td>
-      <td>Chapter Arts Centre then on Wales tour (14 dates)</td>
+      <td>Chapter Arts Centre then Wales tour (14 dates)</td>
       <td>Relighter (Touring)</td>
     </tr>
     <tr>
@@ -174,7 +240,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Feb 2022</td>
       <td>
-        <a href="https://cutazz.com/2022/01/20/rise/">CUTAZZ Showcase: Rise</a>
+        <!-- <a href="https://cutazz.com/2022/01/20/rise/">CUTAZZ Showcase: Rise</a> -->
+        CUTAZZ Showcase: Rise
       </td>
       <td>CUTAZZ</td>
       <td>Great Hall at the Leys</td>
@@ -253,7 +320,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Dec 2019</td>
       <td>
-        <a href="https://www.lutg.org/lear.html">Lear</a>
+        <!-- <a href="https://www.lutg.org/lear.html">Lear</a> -->
+        Lear
       </td>
       <td>LUTG</td>
       <td>Moor Space, The Dukes Theatre, Lancaster</td>
@@ -262,7 +330,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Dec 2019</td>
       <td>
-        <a href="https://www.lutg.org/things-i-know-to-be-true.html">Things I Know To Be True</a>
+        <!-- <a href="https://www.lutg.org/things-i-know-to-be-true.html">Things I Know To Be True</a> -->
+        Things I Know To Be True
       </td>
       <td>LUTG</td>
       <td>Nuffield Theatre Lancaster</td>
@@ -271,7 +340,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Nov 2019</td>
       <td>
-        <a href="https://www.lutg.org/katherine-howard.html">Katherine Howard</a>
+        <!-- <a href="https://www.lutg.org/katherine-howard.html">Katherine Howard</a> -->
+        Katherine Howard
       </td>
       <td>LUTG</td>
       <td>The Red Lion, Lancaster University</td>
@@ -280,7 +350,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Nov 2019</td>
       <td>
-        <a href="https://www.lutg.org/horatio.html">Horatio</a>
+        <!-- <a href="https://www.lutg.org/horatio.html">Horatio</a> -->
+        Horatio
       </td>
       <td>LUTG</td>
       <td>LICA Studio, Lancaster University</td>
@@ -289,7 +360,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Aug 2019</td>
       <td>
-        <a href="https://www.lutg.org/dr-faustus-2019.html">Dr. Faustus</a>
+        <!-- <a href="https://www.lutg.org/dr-faustus-2019.html">Dr. Faustus</a> -->
+        Dr. Faustus
       </td>
       <td>Lancaster Offshoots</td>
       <td>PQA Venues Q1, Edinburgh Fringe</td>
@@ -298,7 +370,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Jun 2019</td>
       <td>
-        <a href="https://www.lutg.org/twelfth-night.html">Twelfth Night</a>
+        <!-- <a href="https://www.lutg.org/twelfth-night.html">Twelfth Night</a> -->
+        Twelfth Night
       </td>
       <td>LUTG</td>
       <td>The Dell, Williamson Park, Lancaster</td>
@@ -314,7 +387,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Jun 2019</td>
       <td>
-        <a href="https://www.lutg.org/games-and-after-liverpool.html">Games &amp; After Liverpool</a>
+        <!-- <a href="https://www.lutg.org/games-and-after-liverpool.html">Games &amp; After Liverpool</a> -->
+        Games &amp; After Liverpool
       </td>
       <td>LUTG</td>
       <td>County Diner/Fylde Common Room/The Red Lion, Lancaster University</td>
@@ -323,7 +397,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>May 2019</td>
       <td>
-        <a href="https://www.lutg.org/collab.html">Hairspray!</a>
+        <!-- <a href="https://www.lutg.org/collab.html">Hairspray!</a> -->
+        Hairspray!
       </td>
       <td>LUTG</td>
       <td>Nuffield Theatre Lancaster</td>
@@ -332,7 +407,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Mar 2019</td>
       <td>
-        <a href="https://www.lutg.org/dinner.html">Dinner</a>
+        <!-- <a href="https://www.lutg.org/dinner.html">Dinner</a> -->
+        Dinner
       </td>
       <td>LUTG</td>
       <td>Jack Hylton Room, Lancaster University</td>
@@ -341,7 +417,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Mar 2019</td>
       <td>
-        <a href="https://www.lutg.org/breakfast-at-tiffanys.html">Breakfast At Tiffany&#39;s</a>
+        <!-- <a href="https://www.lutg.org/breakfast-at-tiffanys.html">Breakfast At Tiffany&#39;s</a> -->
+        Breakfast At Tiffany&#39;s
       </td>
       <td>LUTG</td>
       <td>Nuffield Theatre Lancaster</td>
@@ -350,7 +427,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Mar 2019</td>
       <td>
-        <a href="https://www.lutg.org/an-ideal-husband.html">An Ideal Husband</a>
+        <!-- <a href="https://www.lutg.org/an-ideal-husband.html">An Ideal Husband</a> -->
+        An Ideal Husband
       </td>
       <td>LUTG</td>
       <td>Kings Arms Hotel, Lancaster</td>
@@ -359,7 +437,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Feb 2019</td>
       <td>
-        <a href="https://www.lutg.org/click.html">Click</a>
+        <!-- <a href="https://www.lutg.org/click.html">Click</a> -->
+        Click
       </td>
       <td>LUTG</td>
       <td>The Minor Hall, Lancaster University</td>
@@ -368,7 +447,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Feb 2019</td>
       <td>
-        <a href="https://www.lutg.org/z-is-for-zelda.html">Z Is For Zelda</a>
+        <!-- <a href="https://www.lutg.org/z-is-for-zelda.html">Z Is For Zelda</a> -->
+        Z Is For Zelda
       </td>
       <td>LUTG</td>
       <td>LICA Studio, Lancaster University</td>
@@ -377,7 +457,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Feb 2019</td>
       <td>
-        <a href="https://www.lutg.org/mamma-mia.html">Charity Showcase: Mamma Mia</a>
+        <!-- <a href="https://www.lutg.org/mamma-mia.html">Charity Showcase: Mamma Mia</a> -->
+        Charity Showcase: Mamma Mia
       </td>
       <td>Lancaster University Ballroom Dance Society</td>
       <td>The Great Hall, Lancaster University</td>
@@ -401,7 +482,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Dec 2018</td>
       <td>
-        <a href="https://www.lutg.org/love-from-a-stranger.html">Love From A Stranger</a>
+        <!-- <a href="https://www.lutg.org/love-from-a-stranger.html">Love From A Stranger</a> -->
+        Love From A Stranger
       </td>
       <td>LUTG</td>
       <td>Kings Arms Hotel, Lancaster</td>
@@ -410,7 +492,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Nov 2018</td>
       <td>
-        <a href="https://www.lutg.org/stop-the-play.html">Stop!... The Play</a>
+        <!-- <a href="https://www.lutg.org/stop-the-play.html">Stop!... The Play</a> -->
+        Stop!... The Play
       </td>
       <td>LUTG</td>
       <td>The Playroom, Lancaster University</td>
@@ -419,7 +502,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Apr 2018</td>
       <td>
-        <a href="https://www.lutg.org/collab.html">Sister Act: The Musical</a>
+        <!-- <a href="https://www.lutg.org/collab.html">Sister Act: The Musical</a> -->
+        Sister Act: The Musical
       </td>
       <td>LUTG</td>
       <td>Nuffield Theatre Lancaster</td>
@@ -428,7 +512,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Jun 2018</td>
       <td>
-        <a href="https://www.lutg.org/the-39-steps.html">The 39 Steps</a>
+        <!-- <a href="https://www.lutg.org/the-39-steps.html">The 39 Steps</a> -->
+        The 39 Steps
       </td>
       <td>LUTG</td>
       <td>Dalton Rooms, Lancaster</td>
@@ -437,7 +522,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Jun 2018</td>
       <td>
-        <a href="https://www.lutg.org/dunsinane.html">Dunsinane</a>
+        <!-- <a href="https://www.lutg.org/dunsinane.html">Dunsinane</a> -->
+        Dunsinane
       </td>
       <td>LUTG</td>
       <td>Brandrigg Room, Lancaster University</td>
@@ -446,7 +532,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Jun 2018</td>
       <td>
-        <a href="https://www.lutg.org/two.html">Two</a>
+        <!-- <a href="https://www.lutg.org/two.html">Two</a> -->
+        Two
       </td>
       <td>LUTG</td>
       <td>Park Hotel, Lancaster</td>
@@ -455,7 +542,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Mar 2018</td>
       <td>
-        <a href="https://www.lutg.org/spring-awakening.html">Spring Awakening</a>
+        <!-- <a href="https://www.lutg.org/spring-awakening.html">Spring Awakening</a> -->
+        Spring Awakening
       </td>
       <td>LUTG</td>
       <td>Nuffield Theatre Lancaster</td>
@@ -479,7 +567,8 @@ Below is a list of my show credits and the roles I performed for them. Unless ot
     <tr>
       <td>Dec 2017</td>
       <td>
-        <a href="https://www.lutg.org/macbeth.html">Macbeth</a>
+        <!-- <a href="https://www.lutg.org/macbeth.html">Macbeth</a> -->
+        Macbeth
       </td>
       <td>LUTG</td>
       <td>Nuffield Theatre Lancaster</td>
